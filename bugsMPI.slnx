@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="bugsMPI.vcxproj" Id="748c6bc8-6ba5-4650-8d5e-6d9f44bcc758" />
+</Solution>
